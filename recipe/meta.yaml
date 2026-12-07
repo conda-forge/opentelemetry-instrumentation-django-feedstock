@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-instrumentation-django" %}
-{% set version = "0.66b3" %}
+{% set version = "0.67b1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_instrumentation_django-{{ version }}.tar.gz
-  sha256: dcddbc7c0a0d94195b6f06c2f40015629ea838fc1560700d2e180392aae63d49
+  sha256: 4f85ef8c7d350304e38565993d564356561eedd2a711c3113e52394738238b6c
 
 build:
   noarch: python
@@ -22,10 +22,10 @@ requirements:
   run:
     - python >={{ python_min }}
     - opentelemetry-api ~=1.12
-    - opentelemetry-instrumentation-wsgi ==0.66b3
-    - opentelemetry-instrumentation ==0.66b3
-    - opentelemetry-semantic-conventions ==0.66b3
-    - opentelemetry-util-http ==0.66b3
+    - opentelemetry-instrumentation-wsgi ==0.67b1
+    - opentelemetry-instrumentation ==0.67b1
+    - opentelemetry-semantic-conventions ==0.67b1
+    - opentelemetry-util-http ==0.67b1
     - django >=2.0
     # - opentelemetry-instrumentation-asgi ==0.58b0
     # - opentelemetry-instrumentation-asgi ==0.59b0
@@ -41,6 +41,7 @@ requirements:
     # - opentelemetry-instrumentation-asgi ==0.66b1
     # - opentelemetry-instrumentation-asgi ==0.66b2
     # - opentelemetry-instrumentation-asgi ==0.66b3
+    # - opentelemetry-instrumentation-asgi ==0.67b1
 
 test:
   imports:
